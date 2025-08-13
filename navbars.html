@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbars</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/5a6d68e11a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="buttons.html">Buttons</a></li>
+            <li><a href="cards.html">Cards</a></li>
+            <li><a href="#">Navbars</a></li>
+            
+        </ul>
+         <button id="dark-mode-toggle">🌙Dark Mode</button>
+    </nav>
+   
+    <h1>10+ styled Navbar variants</h1>
+    <main class="navbar-grid">
+        <!-- fixed navbar -->
+         <section class="navbar fixed-navbar">
+            <div class="logo">Fixed</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+         </section>
+         <!-- stcky navbar -->
+         <section class="navbar sticky-navbar">
+            <div class="logo">Sticky</div>
+            <ul>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+         </section>
+         <!-- Centered navbar -->
+          <section class="navbar centered-navbar">
+            <div class="logo">Centered</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+         </section>
+         <!-- icon navbar -->
+          <section class="navbar icon-navbar">
+            <div class="logo"><i class="fas fa-feather-alt"></i>Portfolio</div>
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i>Home</a></li>
+                <li><a href="#"><i class="fas fa-user"></i>User</a></li>
+                <li><a href="#"><i class="fas fa-envelope"></i>Email</a></li>
+            </ul>
+         </section>
+         <!-- brand logo navbar -->
+          <section class="navbar brand-navbar">
+            <div class="logo">🌀MyBrand</div>
+            <ul>
+                <li><a href="#">Docs</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+         </section>
+           <!-- mobile slidein logo navbar -->
+          <section class="navbar mobile-navbar">
+            <div class="logo">SlideNav</div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul id="mobileMenu" class="hidden">
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Sign Up</a></li>
+            </ul>
+         </section>
+           <!-- dropdown menu navbar -->
+          <section class="navbar dropdown-navbar">
+            <div class="logo">DropMenu</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Design</a></li>
+                        <li><a href="#">Code</a></li>
+                        <li><a href="#">Deploy</a></li>
+                    </ul>
+                </li>
+            </ul>
+         </section>
+         <!-- search bar navbar -->
+          <section class="navbar navbar-search">
+            <div class="logo">SearchIt</div>
+            <input type="text" class="search-input" placeholder="Search"/>
+          </section>
+          <!-- Hamburger Menu -->
+           <section class="navbar hamburger-navbar">
+            <div class="logo">BurgerNav</div>
+            <div class="hamburger" onclick="toggleMenu2()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul id="hamburgerMenu" class="hidden">
+                <li class="dropdown"><a href="#">Features</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Explore</a></li>
+                    <li><a href="#">Build</a></li>
+                </ul></li>
+                <li class="dropdown"><a href="#">Pricing</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Basic</a></li>
+                    <li><a href="#">Premium</a></li>
+                </ul></li>
+            </ul>
+           </section>
+           <!-- transparent navbar -->
+            <section class="navbar transparent-navbar">
+                <div class="logo">GlassNav</div>
+                <ul>
+                    <li><a href="#">Explore</a></li>
+                    <li><a href="#">Build</a></li>
+                </ul>
+            </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
